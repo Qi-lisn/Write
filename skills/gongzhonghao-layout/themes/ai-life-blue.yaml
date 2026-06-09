@@ -1,0 +1,30 @@
+# AI 生活感主题
+name: ai-life-blue
+type: code
+description: "【AI生活感】蓝色专业底色，加入暖橙强调，适合 AI 产品反思类公众号文章"
+version: "1.0"
+
+style_info:
+  mood: "专业、真实、温暖"
+  colors: "蓝色主调 + 暖橙强调"
+  best_for: "AI 产品、产品经理复盘、真实经历反思"
+
+colors:
+  background: "#f6f9fc"
+  text: "#263241"
+  primary: "#2f6f9f"
+  secondary: "#d96f43"
+  quote_background: "#eef6ff"
+
+renderer:
+  h2_icon: "◆"
+  h2_icon_shadow: "0 0 10px rgba(47, 111, 159, 0.25)"
+  card_background_image: "linear-gradient(rgba(47, 111, 159, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(217, 111, 67, 0.028) 1px, transparent 1px)"
+  card_background_size: "22px 22px"
+  card_border: "1px solid rgba(47, 111, 159, 0.12)"
+  card_shadow: "0 10px 30px rgba(38, 50, 65, 0.06), 0 0 16px rgba(217, 111, 67, 0.12)"
+  card_border_radius: "12px"
+  font_size: "16px"
+  line_height: "1.9"
+  letter_spacing: "0.2px"
+  hr_style: "border: none; height: 1px; background: linear-gradient(90deg, transparent, rgba(217, 111, 67, 0.28), rgba(47, 111, 159, 0.18), transparent);"

@@ -1,0 +1,27 @@
+{
+  "author": "AI产品手记",
+  "author_icon": "",
+  "description": "微信公众号文章排版 Skill。用于确认正文后，将 Markdown 或纯文本整理为适合微信公众号编辑器粘贴的 HTML，并检查标题、摘要、图片占位和移动端阅读效果。",
+  "detail_describe": "面向「AI产品手记」的排版工作流：只在正文内容确认后使用，负责整理 Markdown、选择微信主题、调用 wechat-studio 转换 HTML、保留图片占位符，并检查非正文内容残留、句末标点完整性、句号密度、段落层次、色彩层次、移动端段落长度、标题摘要和图片位置。不负责重新写文章或发布。默认使用 ai-life-blue 主题。",
+  "display_description": "确认正文后生成微信公众号 HTML 排版稿",
+  "display_name": "gongzhonghao-layout",
+  "download_count": 0,
+  "download_url": "",
+  "icon": "",
+  "id": 0,
+  "is_downloaded": true,
+  "last_modified_time": "2026-06-08 00:00:00",
+  "md5": "",
+  "name": "gongzhonghao-layout",
+  "scope": [
+    "main"
+  ],
+  "type": "写作",
+  "use_cases": [
+    "把这篇确认后的文章排版成微信公众号 HTML",
+    "将 Markdown 文章转换成微信可粘贴的 HTML",
+    "检查公众号文章排版、摘要和图片占位",
+    "用 ai-life-blue 主题生成 AI 产品文章的微信 HTML"
+  ],
+  "version": "1.0.0"
+}

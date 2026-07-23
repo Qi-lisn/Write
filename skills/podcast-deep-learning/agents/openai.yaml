@@ -1,0 +1,4 @@
+interface:
+  display_name: "播客深度学习"
+  short_description: "核验播客观点，通过讨论碰撞将外部信息内化为自己的知识与行动"
+  default_prompt: "使用 $podcast-deep-learning 深度解析这期播客，核验核心观点，并通过讨论将结论内化为我的知识。"
